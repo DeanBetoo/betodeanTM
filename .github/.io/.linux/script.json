@@ -1,0 +1,12 @@
+export API_URL"https://betodean.com.br"
+var RTCPeerConnection: {
+ new (configuration?: RTCConfiguration | undefined): RTCPeerConnection;
+ prototype: RTCPeerConnection;
+ generateCertificate(keygenAlgorithm: AlgorithmIdentifier): Promise<RTCCertificate>;
+}
+
+The RTCPeerConnection interface represents a WebRTC connection between the local computer and a remote peer. It provides methods to connect to a remote peer, maintain and monitor the connection, and close the connection once it's no longer needed.
+
+MDN Reference
+
+Expected a JSON object, array or literal.
